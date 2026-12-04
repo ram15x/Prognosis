@@ -25,7 +25,7 @@ def findings(condition: str, inputs: dict) -> list[str]:
         if str(g("hypertension")).lower() in ("1", "1.0", "yes", "true"):
             out.append("Hypertension is recorded.")
     elif condition == "heart":
-        bp, chol, hr, op = g("trestbps"), g("chol"), g("thalach"), g("oldpeak")
+        bp, chol, op = g("trestbps"), g("chol"), g("oldpeak")
         if bp is not None and bp >= 140:
             out.append(f"Resting blood pressure {bp:g} mmHg is high.")
         if chol is not None and chol >= 240:

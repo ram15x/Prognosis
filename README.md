@@ -1,5 +1,7 @@
 # Prognosis
 
+[![ci](https://github.com/ram15x/Prognosis/actions/workflows/ci.yml/badge.svg)](https://github.com/ram15x/Prognosis/actions/workflows/ci.yml)
+
 **Know the risk. See the reason.**
 
 Prognosis is a small clinic tool that estimates the risk of three conditions (diabetes, heart disease and chronic kidney disease), explains each estimate, keeps a history for every patient and produces a PDF report. It is decision support built on public research datasets, not a medical device.
