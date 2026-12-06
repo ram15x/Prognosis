@@ -2,13 +2,7 @@
 
 [![ci](https://github.com/ram15x/Prognosis/actions/workflows/ci.yml/badge.svg)](https://github.com/ram15x/Prognosis/actions/workflows/ci.yml)
 
-**Know the risk. See the reason.**
-
 Prognosis is a small clinic tool that estimates the risk of three conditions (diabetes, heart disease and chronic kidney disease), explains each estimate, keeps a history for every patient and produces a PDF report. It is decision support built on public research datasets, not a medical device.
-
-## How it helps
-
-A risk number on its own is hard to act on. Prognosis shows which inputs pushed an estimate up or down, in percentage points of probability, sorts patients into low, moderate and high bands, and tracks how a patient changes from visit to visit. The report is ready to hand to the patient. Everything is scoped to the clinic that owns the data.
 
 ## What it does
 
