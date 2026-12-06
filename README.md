@@ -113,7 +113,7 @@ streamlit run prognosis/ui/app.py
 
 `python -m prognosis.demo` adds eight clearly fictional patients with three diabetes visits each, so the dashboard and trend pages have something to show. `python -m prognosis.ml.train --quick` is a two-model smoke run. `python -m prognosis.ml.train --rethreshold` recomputes only the band cut points of saved models. `python scripts/make_docs.py` redraws the charts from the saved models.
 
-With Docker: `docker compose up --build`.
+With Docker: `docker compose up --build` (needs a `.env` copied from `.env.example`). Verified on 2026-12-06 with Docker Desktop on Windows: both images built (about 6 minutes), the API's `/health` returned `{"status":"ok","models":["ckd","diabetes","heart"]}`, and the Streamlit container started on port 8501.
 
 The datasets are in `data/raw/`: the Kaggle diabetes prediction dataset, the UCI Cleveland heart disease data and the UCI chronic kidney disease data. Check each source's own terms before reusing them.
 

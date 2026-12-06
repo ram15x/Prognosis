@@ -9,4 +9,4 @@
 - The language-model rewrite of the advice text is tested against a mock server only. The reference cut-offs in the advice text (HbA1c 6.5%, creatinine, blood pressure and so on) are common textbook values, written as pointers for a clinician.
 - Login throttling is in memory and per process. SQLite is fine for one machine, so use Postgres (`PROGNOSIS_DB_URL`) for anything shared. The repo has no HTTPS, so put it behind a proxy.
 - One seed for the split and the models. The heart and kidney comparisons could shuffle a little with another seed.
-- The Dockerfile and docker-compose.yml have not been run.
+- The Dockerfile and docker-compose.yml were run once on 2026-12-06 (Docker Desktop, Windows): both images built, `/health` reported all three models loaded, and the dashboard container started. The dashboard pages were not exercised in that run.
